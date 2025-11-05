@@ -5,7 +5,7 @@ function thinking(){
     var isNumber = /[0-9+\-.,]/.test(text);
 
     if (text === '' || isNumber) {
-        output.innerHTML = 'Para que eu possa contar as palavras, eu preciso de uma frase 😔';
+        output.innerHTML = 'Até para contar palavras, preciso primeiro de uma frase 😔';
     } else {
         var arr = text.trim().split(/\s+/);
 
@@ -23,4 +23,5 @@ document.getElementById('textInput').addEventListener('keydown', function(event)
             thinking();
         }
     }
+
 );
